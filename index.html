@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Herbal Nusantara | Solusi Sehat Alami</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            400: '#34d399',
+                            500: '#10b981',
+                            600: '#059669',
+                            900: '#064e3b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-900 text-gray-100 font-sans antialiased flex flex-col min-h-screen">
+
+    <nav class="bg-slate-800/90 backdrop-blur-md border-b border-slate-700 sticky top-0 z-50 px-6 py-4 flex justify-between items-center transition-all">
+        <div class="text-xl font-bold text-brand-400 tracking-wider flex items-center gap-2">
+            <i class="fa-solid fa-leaf text-brand-500"></i> Herbal Nusantara
+        </div>
+        <div class="hidden md:flex gap-6 text-sm font-medium">
+            <a href="#beranda" class="hover:text-brand-400 transition-colors">Beranda</a>
+            <a href="#tentang" class="hover:text-brand-400 transition-colors">Cerita Kami</a>
+            <a href="#produk" class="hover:text-brand-400 transition-colors">Katalog</a>
+            <a href="#testimoni" class="hover:text-brand-400 transition-colors">Testimoni</a>
+            <a href="#faq" class="hover:text-brand-400 transition-colors">FAQ</a>
+        </div>
+        <a href="#produk" class="bg-brand-500 hover:bg-brand-600 text-white text-sm font-bold py-2 px-6 rounded-full transition-colors shadow-lg shadow-brand-500/20 flex items-center gap-2">
+            <i class="fa-brands fa-whatsapp text-lg"></i> Pesan Sekarang
+        </a>
+    </nav>
+
+    <header id="beranda" class="relative pt-28 pb-20 px-4 flex flex-col items-center justify-center text-center border-b border-slate-800">
+        <div class="max-w-4xl mx-auto z-10">
+            <span class="px-4 py-1.5 rounded-full border border-brand-500/50 bg-brand-900/40 text-brand-400 text-sm font-bold tracking-wide mb-6 inline-block">
+                <i class="fa-solid fa-check-circle mr-1"></i> 100% Bahan Organik & Tersertifikasi BPOM
+            </span>
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-6 leading-tight text-white">
+                Kembali ke Alam, <br>
+                <span class="text-brand-400">Kembalikan Sehatmu.</span>
+            </h1>
+            <p class="text-gray-300 mb-10 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
+                Solusi herbal tradisional warisan leluhur Nusantara. Diproses secara modern dan higienis untuk menjaga stamina serta imunitas tubuh keluarga Anda setiap hari.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#produk" class="bg-brand-500 hover:bg-brand-600 text-white font-bold py-4 px-10 rounded-full transition-transform transform hover:scale-105 flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-cart-shopping"></i> Lihat Katalog
+                </a>
+                <a href="https://wa.me/6281234567890?text=Halo%20Admin%20Herbal%20Nusantara,%20saya%20mau%20konsultasi%20dulu%20boleh?" target="_blank" class="bg-slate-800 hover:bg-slate-700 border border-slate-600 text-white font-bold py-4 px-10 rounded-full transition-colors flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp text-brand-400"></i> Konsultasi Gratis
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="py-8 border-b border-slate-800 bg-slate-900/50">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="text-sm text-gray-500 font-semibold tracking-widest uppercase mb-6">Telah Diliput Oleh Berbagai Media Nasional</p>
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-50 grayscale hover:grayscale-0 transition-all duration-500">
+                <div class="text-xl font-bold font-serif italic text-white">Kompas.com</div>
+                <div class="text-xl font-extrabold text-blue-500">detik<span class="text-white">Health</span></div>
+                <div class="text-2xl font-bold tracking-tighter text-red-500">Liputan6</div>
+                <div class="text-xl font-bold border-2 border-white px-2 py-1 text-white">CNN Indonesia</div>
+                <div class="text-xl font-semibold text-orange-400">Kumparan</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-4 bg-brand-900/20 border-b border-slate-800">
+        <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <div class="text-4xl md:text-5xl font-extrabold text-brand-400 mb-2">15.000+</div>
+                <p class="text-gray-400 font-medium">Pelanggan Puas</p>
+            </div>
+            <div>
+                <div class="text-4xl md:text-5xl font-extrabold text-brand-400 mb-2">24</div>
+                <p class="text-gray-400 font-medium">Varian Herbal</p>
+            </div>
+            <div>
+                <div class="text-4xl md:text-5xl font-extrabold text-brand-400 mb-2">100%</div>
+                <p class="text-gray-400 font-medium">Bahan Organik</p>
+            </div>
+            <div>
+                <div class="text-4xl md:text-5xl font-extrabold text-brand-400 mb-2">5 Tahun</div>
+                <p class="text-gray-400 font-medium">Pengalaman Klinis</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="tentang" class="py-20 px-4 max-w-6xl mx-auto w-full">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div class="relative">
+                <div class="w-full h-[400px] rounded-3xl overflow-hidden bg-slate-700 relative z-10 border border-slate-600 group">
+                    <img src="https://placehold.co/600x800/064e3b/ffffff?text=Perkebunan+Herbal+Organik" alt="Bahan Herbal" class="object-cover w-full h-full group-hover:scale-105 transition-transform duration-700">
+                    <div class="absolute inset-0 flex items-center justify-center bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <button class="w-16 h-16 bg-brand-500 rounded-full flex items-center justify-center text-white text-2xl shadow-lg shadow-brand-500/50 hover:bg-brand-400 hover:scale-110 transition-all">
+                            <i class="fa-solid fa-play ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+                <div class="absolute -bottom-6 -right-6 w-48 h-48 bg-brand-600 rounded-3xl -z-0 opacity-50 blur-2xl"></div>
+            </div>
+            <div>
+                <h4 class="text-brand-400 font-bold tracking-widest uppercase mb-2">Cerita Kami</h4>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-6">Berawal dari Resep Keluarga untuk Nusantara</h2>
+                <p class="text-gray-300 mb-4 leading-relaxed">
+                    Herbal Nusantara bermula dari keresahan melihat banyaknya produk kesehatan di pasaran yang diklaim "alami" namun masih menggunakan pengawet kimia dan perasa buatan. Kami percaya bahwa alam telah menyediakan obat terbaik untuk tubuh kita.
+                </p>
+                <p class="text-gray-300 mb-8 leading-relaxed">
+                    Berbekal catatan pengobatan leluhur yang diwariskan turun-temurun, kami memformulasikan ulang resep tradisional dengan bantuan teknologi ekstraksi modern. Hasilnya? Ramuan herbal yang khasiatnya tetap utuh, higienis, dan aman dikonsumsi harian oleh keluarga Indonesia.
+                </p>
+                <ul class="space-y-3">
+                    <li class="flex items-center gap-3 text-gray-200"><i class="fa-solid fa-circle-check text-brand-500"></i> Dipanen dari petani lokal terpercaya</li>
+                    <li class="flex items-center gap-3 text-gray-200"><i class="fa-solid fa-circle-check text-brand-500"></i> Tanpa ampas, lebih mudah diserap tubuh</li>
+                    <li class="flex items-center gap-3 text-gray-200"><i class="fa-solid fa-circle-check text-brand-500"></i> Diawasi oleh ahli farmasi berpengalaman</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-4 bg-slate-800 border-y border-slate-700">
+        <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-10">
+            <div class="w-48 h-48 md:w-64 md:h-64 shrink-0 rounded-full overflow-hidden border-4 border-brand-500 shadow-xl shadow-brand-500/20">
+                <img src="https://placehold.co/400x400/0f172a/ffffff?text=Foto+Dokter" alt="Ahli Herbal" class="w-full h-full object-cover">
+            </div>
+            <div>
+                <i class="fa-solid fa-quote-left text-5xl text-slate-600 mb-4"></i>
+                <h3 class="text-2xl font-bold text-white mb-4 leading-relaxed italic">"Pengobatan herbal modern harus menggabungkan kearifan lokal dengan standar klinis yang higienis. Herbal Nusantara telah berhasil mengekstraksi esensi alam tanpa merusak nutrisi aktifnya. Ini adalah standar baru untuk suplemen alami keluarga."</h3>
+                <h4 class="text-xl font-bold text-brand-400">Dr. H. Arya Baskoro, M.Si., Apt.</h4>
+                <p class="text-gray-400">Pakar Farmakognosi & Peneliti Obat Tradisional</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4">
+        <div class="max-w-6xl mx-auto w-full">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-white mb-4">Standar Kualitas Ekstraksi</h2>
+                <p class="text-gray-400">Dari ladang hingga ke tangan Anda, kami menjaga kemurniannya secara ketat.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center relative">
+                <div class="hidden md:block absolute top-8 left-[12%] right-[12%] h-0.5 bg-slate-700 -z-10"></div>
+                
+                <div class="flex flex-col items-center group">
+                    <div class="w-16 h-16 rounded-full bg-slate-900 border-4 border-slate-700 flex items-center justify-center text-brand-400 text-xl font-bold mb-4 z-10 group-hover:border-brand-400 transition-colors">1</div>
+                    <h4 class="text-white font-bold mb-2">Pemilihan Bahan</h4>
+                    <p class="text-sm text-gray-400">Disortir ketat hanya bahan rempah dan madu Grade A dari sumber terbaik.</p>
+                </div>
+                <div class="flex flex-col items-center group">
+                    <div class="w-16 h-16 rounded-full bg-slate-900 border-4 border-slate-700 flex items-center justify-center text-brand-400 text-xl font-bold mb-4 z-10 group-hover:border-brand-400 transition-colors">2</div>
+                    <h4 class="text-white font-bold mb-2">Sterilisasi Ozon</h4>
+                    <p class="text-sm text-gray-400">Pencucian menggunakan teknologi mutakhir untuk menghilangkan bakteri.</p>
+                </div>
+                <div class="flex flex-col items-center group">
+                    <div class="w-16 h-16 rounded-full bg-slate-900 border-4 border-slate-700 flex items-center justify-center text-brand-400 text-xl font-bold mb-4 z-10 group-hover:border-brand-400 transition-colors">3</div>
+                    <h4 class="text-white font-bold mb-2">Ekstraksi Dingin</h4>
+                    <p class="text-sm text-gray-400">Diproses tanpa suhu panas ekstrem agar nutrisi alami dan vitamin tidak rusak.</p>
+                </div>
+                <div class="flex flex-col items-center group">
+                    <div class="w-16 h-16 rounded-full bg-brand-500 border-4 border-slate-900 flex items-center justify-center text-white text-xl font-bold mb-4 z-10 scale-110 shadow-lg shadow-brand-500/50"><i class="fa-solid fa-box-check"></i></div>
+                    <h4 class="text-white font-bold mb-2">Quality Control Lab</h4>
+                    <p class="text-sm text-gray-400">Pengujian lab akhir secara mikrobiologis sebelum dikemas higienis.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 px-4 bg-brand-600 border-y border-brand-500 relative overflow-hidden">
+        <div class="absolute inset-0 opacity-20 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]"></div>
+        <div class="max-w-4xl mx-auto flex flex-col md:flex-row items-center justify-center gap-8 text-center md:text-left relative z-10">
+            <i class="fa-solid fa-shield-halved text-7xl text-white drop-shadow-lg"></i>
+            <div>
+                <h2 class="text-3xl font-extrabold text-white mb-2">Garansi 100% Uang Kembali</h2>
+                <p class="text-brand-100 text-lg">Jika produk yang Anda terima palsu, rusak dalam perjalanan, atau segel terbuka, kami akan mengembalikan uang Anda secara utuh tanpa syarat yang rumit!</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="produk" class="py-20 px-4 max-w-6xl mx-auto w-full">
+        <div class="mb-12 border-b border-slate-800 pb-6 flex flex-col md:flex-row md:justify-between md:items-end gap-4">
+            <div>
+                <h2 class="text-3xl md:text-4xl font-bold mb-2 text-white">Katalog Produk Terlaris</h2>
+                <p class="text-gray-400">Konsultasi dan pemesanan langsung ditangani oleh Admin via WhatsApp.</p>
+            </div>
+            <div class="bg-slate-800 px-4 py-2 rounded-lg border border-slate-700 flex items-center gap-2 text-sm text-brand-400 font-bold">
+                <i class="fa-solid fa-truck-fast"></i> Melayani COD (Bayar di Tempat)
+            </div>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+            <div class="bg-slate-800 border border-slate-700 p-6 rounded-3xl md:col-span-2 flex flex-col md:flex-row gap-8 relative shadow-2xl">
+                <div class="absolute top-0 right-0 bg-brand-500 text-white text-xs font-bold px-4 py-2 rounded-bl-xl z-20">🔥 Paling Dicari</div>
+                <div class="w-full md:w-1/2 h-64 md:h-full rounded-2xl overflow-hidden bg-slate-700 min-h-[250px]">
+                    <img src="https://placehold.co/600x500/064e3b/ffffff?text=Madu+Hutan+Liar+Premium" alt="Madu Hutan" class="object-cover w-full h-full hover:scale-105 transition-transform duration-500">
+                </div>
+                <div class="w-full md:w-1/2 flex flex-col py-2 justify-center">
+                    <h3 class="text-3xl font-bold text-brand-400 mb-3">Madu Hutan Liar Sumatera</h3>
+                    <p class="text-gray-300 mb-6 text-sm leading-relaxed">Madu murni 100% yang dipanen langsung dari sarang lebah liar di hutan Sumatera. Sangat efektif untuk meredakan radang tenggorokan, batuk, dan meningkatkan daya tahan tubuh.</p>
+                    <div class="mt-auto pt-4 border-t border-slate-700 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4">
+                        <div>
+                            <div class="text-sm text-gray-400 line-through">Rp 120.000</div>
+                            <span class="text-3xl font-bold text-white">Rp 85.000</span>
+                        </div>
+                        <a href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20mau%20pesan%20Madu%20Hutan%20Liar%20Sumatera" target="_blank" class="bg-brand-500 hover:bg-brand-600 px-6 py-3 rounded-xl font-bold text-white transition-colors flex items-center justify-center gap-2 w-full lg:w-auto">
+                            <i class="fa-brands fa-whatsapp text-xl"></i> Chat WA
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 border border-slate-700 p-6 rounded-3xl flex flex-col">
+                <div class="w-full h-48 rounded-2xl overflow-hidden mb-5 bg-slate-700 relative">
+                    <div class="absolute top-2 left-2 bg-slate-900/80 text-white text-xs px-2 py-1 rounded">Isi 60 Kapsul</div>
+                    <img src="https://placehold.co/400x300/064e3b/ffffff?text=Ekstrak+Jahe+Merah" alt="Jahe Merah" class="object-cover w-full h-full hover:scale-105 transition-transform duration-500">
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2">Ekstrak Jahe Merah</h3>
+                <p class="text-gray-400 mb-6 text-sm flex-grow">Menghangatkan tubuh seketika, melancarkan peredaran darah, dan ampuh meredakan gejala masuk angin.</p>
+                <div class="flex justify-between items-center border-t border-slate-700 pt-4">
+                    <span class="text-2xl font-bold text-white">Rp 45.000</span>
+                    <a href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20mau%20pesan%20Ekstrak%20Jahe%20Merah" target="_blank" class="bg-brand-500 hover:bg-brand-600 text-white px-4 py-2.5 rounded-xl text-sm font-bold transition-colors flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Chat WA
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 border border-slate-700 p-6 rounded-3xl flex flex-col">
+                <div class="w-full h-48 rounded-2xl overflow-hidden mb-5 bg-slate-700 relative">
+                    <div class="absolute top-2 left-2 bg-slate-900/80 text-white text-xs px-2 py-1 rounded">Isi 60 Kapsul</div>
+                    <img src="https://placehold.co/400x300/064e3b/ffffff?text=Kapsul+Sambiloto" alt="Sambiloto" class="object-cover w-full h-full hover:scale-105 transition-transform duration-500">
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2">Kapsul Sambiloto</h3>
+                <p class="text-gray-400 mb-6 text-sm flex-grow">Praktis tanpa rasa pahit. Membantu mengontrol tekanan darah tinggi dan kadar gula darah secara bertahap.</p>
+                <div class="flex justify-between items-center border-t border-slate-700 pt-4">
+                    <span class="text-2xl font-bold text-white">Rp 60.000</span>
+                    <a href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20mau%20pesan%20Kapsul%20Sambiloto" target="_blank" class="bg-brand-500 hover:bg-brand-600 text-white px-4 py-2.5 rounded-xl text-sm font-bold transition-colors flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Chat WA
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 border border-slate-700 p-6 rounded-3xl flex flex-col">
+                <div class="w-full h-48 rounded-2xl overflow-hidden mb-5 bg-slate-700 relative">
+                    <div class="absolute top-2 left-2 bg-slate-900/80 text-white text-xs px-2 py-1 rounded">Isi 25 Kantong</div>
+                    <img src="https://placehold.co/400x300/064e3b/ffffff?text=Teh+Gurah+Mint" alt="Teh Gurah" class="object-cover w-full h-full hover:scale-105 transition-transform duration-500">
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2">Teh Gurah Celup Mint</h3>
+                <p class="text-gray-400 mb-6 text-sm flex-grow">Melegakan saluran pernapasan, membersihkan lendir di tenggorokan dengan sensasi mint segar.</p>
+                <div class="flex justify-between items-center border-t border-slate-700 pt-4">
+                    <span class="text-2xl font-bold text-white">Rp 35.000</span>
+                    <a href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20mau%20pesan%20Teh%20Gurah%20Mint" target="_blank" class="bg-brand-500 hover:bg-brand-600 text-white px-4 py-2.5 rounded-xl text-sm font-bold transition-colors flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Chat WA
+                    </a>
+                </div>
+            </div>
+            
+            <div class="bg-slate-800 border border-slate-700 p-6 rounded-3xl flex flex-col">
+                <div class="w-full h-48 rounded-2xl overflow-hidden mb-5 bg-slate-700 relative">
+                    <div class="absolute top-2 left-2 bg-slate-900/80 text-white text-xs px-2 py-1 rounded">Isi 60 Kapsul</div>
+                    <img src="https://placehold.co/400x300/064e3b/ffffff?text=Sari+Kunyit+Asam" alt="Kunyit Asam" class="object-cover w-full h-full hover:scale-105 transition-transform duration-500">
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2">Ekstrak Kunyit Asam</h3>
+                <p class="text-gray-400 mb-6 text-sm flex-grow">Membantu meredakan nyeri haid (dismenore), menyegarkan badan, dan tinggi antiinflamasi.</p>
+                <div class="flex justify-between items-center border-t border-slate-700 pt-4">
+                    <span class="text-2xl font-bold text-white">Rp 40.000</span>
+                    <a href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20mau%20pesan%20Sari%20Kunyit%20Asam" target="_blank" class="bg-brand-500 hover:bg-brand-600 text-white px-4 py-2.5 rounded-xl text-sm font-bold transition-colors flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> Chat WA
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-slate-800 to-brand-900/40 border border-brand-500/40 p-8 rounded-3xl md:col-span-3 flex flex-col md:flex-row items-center justify-between mt-4 shadow-[0_0_30px_rgba(16,185,129,0.15)]">
+                <div class="mb-6 md:mb-0 text-center md:text-left">
+                    <div class="text-brand-400 font-bold text-sm tracking-widest uppercase mb-2"><i class="fa-solid fa-gift mr-1"></i> Promo Bundling Terbatas</div>
+                    <h3 class="text-2xl md:text-3xl font-bold text-white mb-2">Paket Lengkap Keluarga Fit</h3>
+                    <p class="text-gray-400 max-w-xl text-sm">Terdiri dari 1 Madu Hutan Liar, 2 Botol Jahe Merah, dan 1 Botol Sambiloto. Cocok untuk persediaan bulanan. Gratis Ongkir se-Jawa!</p>
+                </div>
+                <div class="text-center md:text-right flex flex-col items-center md:items-end">
+                    <div class="text-lg line-through text-gray-500 mb-1">Rp 235.000</div>
+                    <div class="text-4xl font-extrabold text-brand-400 mb-4">Rp 199.000</div>
+                    <a href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20mau%20ambil%20Promo%20Bundling%20Keluarga%20Fit" target="_blank" class="bg-brand-500 text-white hover:bg-brand-400 px-8 py-4 rounded-full font-bold transition-colors shadow-lg shadow-brand-500/30 flex items-center gap-2 text-lg w-full md:w-auto justify-center">
+                        <i class="fa-brands fa-whatsapp text-2xl"></i> Chat WA Promo Ini
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="testimoni" class="py-20 px-4 max-w-6xl mx-auto w-full border-t border-slate-800">
+        <div class="text-center mb-16">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Apa Kata Pelanggan Kami?</h2>
+            <p class="text-gray-400">Ribuan orang telah merasakan perubahan nyata bersama Herbal Nusantara.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-slate-800 border border-slate-700 p-8 rounded-3xl relative">
+                <i class="fa-solid fa-quote-left text-4xl text-slate-700 absolute top-6 right-6"></i>
+                <div class="text-yellow-400 text-sm mb-4">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-gray-300 mb-8 italic">"Madu hutannya benar-benar terasa murni. Anak saya yang tadinya sering batuk pilek, semenjak rutin minum ini tiap pagi jadi jauh lebih fit. Adminnya juga edukatif banget pas diajak konsultasi WA."</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-brand-900 flex items-center justify-center text-brand-400 font-bold text-xl">S</div>
+                    <div>
+                        <h4 class="font-bold text-white">Siti Aminah</h4>
+                        <span class="text-xs text-gray-500">Ibu Rumah Tangga, Surabaya</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 border border-slate-700 p-8 rounded-3xl relative">
+                <i class="fa-solid fa-quote-left text-4xl text-slate-700 absolute top-6 right-6"></i>
+                <div class="text-yellow-400 text-sm mb-4">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </div>
+                <p class="text-gray-300 mb-8 italic">"Kapsul sambilotonya sangat membantu bapak saya menurunkan tekanan darah setelah rutin sebulan. Biasanya beli rebusan daunnya sangat pahit dan ribet, sekarang tinggal minum kapsul. Top!"</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-brand-900 flex items-center justify-center text-brand-400 font-bold text-xl">B</div>
+                    <div>
+                        <h4 class="font-bold text-white">Budi Santoso</h4>
+                        <span class="text-xs text-gray-500">Karyawan Swasta, Malang</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-slate-800 border border-slate-700 p-8 rounded-3xl relative">
+                <i class="fa-solid fa-quote-left text-4xl text-slate-700 absolute top-6 right-6"></i>
+                <div class="text-yellow-400 text-sm mb-4">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+                <p class="text-gray-300 mb-8 italic">"Sering kerja shift malam bikin badan gampang meriang. Ekstrak jahe merahnya mantap banget, rasanya hangat di perut dan badan terasa enteng paginya. Proses lewat WA juga cepet."</p>
+                <div class="flex items-center gap-4">
+                    <div class="w-12 h-12 rounded-full bg-brand-900 flex items-center justify-center text-brand-400 font-bold text-xl">R</div>
+                    <div>
+                        <h4 class="font-bold text-white">Reza Pahlevi</h4>
+                        <span class="text-xs text-gray-500">Pekerja Pabrik, Sidoarjo</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 max-w-6xl mx-auto w-full border-t border-slate-800">
+        <div class="flex flex-col md:flex-row justify-between items-center md:items-end mb-12 text-center md:text-left gap-4">
+            <div>
+                <h2 class="text-3xl md:text-4xl font-bold mb-2 text-white">Jurnal Kesehatan</h2>
+                <p class="text-gray-400">Tingkatkan wawasan literasi kesehatan Anda.</p>
+            </div>
+            <a href="#" class="text-brand-400 hover:text-brand-300 font-medium whitespace-nowrap bg-slate-800 px-4 py-2 rounded-lg border border-slate-700">Baca Artikel Lainnya &rarr;</a>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-slate-800 border border-slate-700 rounded-3xl overflow-hidden hover:border-brand-500/50 transition-colors group cursor-pointer">
+                <div class="h-48 bg-slate-700 overflow-hidden">
+                    <img src="https://placehold.co/400x250/064e3b/ffffff?text=Edukasi+Madu" alt="Blog Madu" class="object-cover w-full h-full group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xs font-bold text-brand-500 uppercase tracking-wider bg-brand-900/50 px-2 py-1 rounded">Fakta Medis</span>
+                        <span class="text-xs text-gray-500">12 Mei 2026</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-400 transition-colors">5 Mitos Madu Hutan Asli yang Sering Dipercaya Masyarakat</h3>
+                    <p class="text-gray-400 text-sm mb-4 line-clamp-2">Benarkah madu asli tidak dikerubungi semut dan tidak beku di kulkas? Mari kita bedah mitos ini secara sains.</p>
+                </div>
+            </div>
+            <div class="bg-slate-800 border border-slate-700 rounded-3xl overflow-hidden hover:border-brand-500/50 transition-colors group cursor-pointer">
+                <div class="h-48 bg-slate-700 overflow-hidden">
+                    <img src="https://placehold.co/400x250/064e3b/ffffff?text=Edukasi+Jahe" alt="Blog Jahe" class="object-cover w-full h-full group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xs font-bold text-brand-500 uppercase tracking-wider bg-brand-900/50 px-2 py-1 rounded">Gaya Hidup</span>
+                        <span class="text-xs text-gray-500">08 Mei 2026</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-400 transition-colors">Mengganti Kopi Pagi dengan Seduhan Jahe Merah</h3>
+                    <p class="text-gray-400 text-sm mb-4 line-clamp-2">Punya masalah asam lambung tapi butuh energi pagi hari? Ekstrak jahe merah bisa menjadi alternatif sehat pengganti kafein.</p>
+                </div>
+            </div>
+            <div class="bg-slate-800 border border-slate-700 rounded-3xl overflow-hidden hover:border-brand-500/50 transition-colors group cursor-pointer">
+                <div class="h-48 bg-slate-700 overflow-hidden">
+                    <img src="https://placehold.co/400x250/064e3b/ffffff?text=Edukasi+Sambiloto" alt="Blog Sambiloto" class="object-cover w-full h-full group-hover:scale-110 transition-transform duration-500">
+                </div>
+                <div class="p-6">
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="text-xs font-bold text-brand-500 uppercase tracking-wider bg-brand-900/50 px-2 py-1 rounded">Terapi Herbal</span>
+                        <span class="text-xs text-gray-500">01 Mei 2026</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3 group-hover:text-brand-400 transition-colors">Khasiat Daun Sambiloto untuk Stabilkan Gula Darah</h3>
+                    <p class="text-gray-400 text-sm mb-4 line-clamp-2">Selain mengatur pola makan, zat Andrographolide pada Sambiloto terbukti klinis membantu sensitivitas insulin tubuh.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="py-20 px-4 max-w-4xl mx-auto w-full border-t border-slate-800">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white">Pertanyaan Umum (FAQ)</h2>
+            <p class="text-gray-400">Jawaban dari pertanyaan yang paling sering diajukan pelanggan kami.</p>
+        </div>
+        <div class="space-y-4">
+            <div class="bg-slate-800 border border-slate-700 p-6 rounded-2xl hover:border-brand-500/30 transition-colors">
+                <h3 class="font-bold text-lg text-white mb-2 flex items-center justify-between">
+                    Bagaimana cara ordernya?
+                    <i class="fa-solid fa-chevron-down text-brand-500 text-sm"></i>
+                </h3>
+                <p class="text-gray-400 text-sm mt-3 border-t border-slate-700 pt-3">Sangat mudah! Anda cukup menekan tombol "Chat WA" pada produk yang diinginkan. Anda akan langsung terhubung dengan Admin kami via WhatsApp. Anda bisa berkonsultasi gratis dan admin akan membantu merekap pesanan Anda tanpa perlu repot mengisi form panjang.</p>
+            </div>
+            <div class="bg-slate-800 border border-slate-700 p-6 rounded-2xl hover:border-brand-500/30 transition-colors">
+                <h3 class="font-bold text-lg text-white mb-2 flex items-center justify-between">
+                    Apakah melayani COD (Bayar di Tempat)?
+                    <i class="fa-solid fa-chevron-down text-brand-500 text-sm"></i>
+                </h3>
+                <p class="text-gray-400 text-sm mt-3 border-t border-slate-700 pt-3">Ya, kami menyediakan fitur COD. Anda bisa membayar langsung kepada kurir saat barang sampai di depan rumah Anda. Hubungi CS WhatsApp kami untuk mengatur pengiriman COD.</p>
+            </div>
+            <div class="bg-slate-800 border border-slate-700 p-6 rounded-2xl hover:border-brand-500/30 transition-colors">
+                <h3 class="font-bold text-lg text-white mb-2 flex items-center justify-between">
+                    Berapa lama barang sampai?
+                    <i class="fa-solid fa-chevron-down text-brand-500 text-sm"></i>
+                </h3>
+                <p class="text-gray-400 text-sm mt-3 border-t border-slate-700 pt-3">Pengiriman ke Pulau Jawa biasanya memakan waktu 1-3 hari kerja. Untuk luar Pulau Jawa memakan waktu sekitar 3-7 hari kerja tergantung wilayah.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="konsultasi" class="py-20 px-4 border-t border-slate-800">
+        <div class="max-w-5xl mx-auto bg-gradient-to-br from-brand-600 to-brand-900 rounded-[2.5rem] p-10 md:p-16 text-center relative overflow-hidden shadow-[0_20px_50px_rgba(16,185,129,0.2)] border border-brand-500/30">
+            <div class="absolute inset-0 opacity-10 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-white via-transparent to-transparent"></div>
+            
+            <div class="relative z-10">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-4 tracking-tight">Jangan Tunda Kesehatan Anda.</h2>
+                <p class="text-brand-100 mb-10 max-w-2xl mx-auto text-lg leading-relaxed">Ribuan pelanggan telah membuktikan khasiatnya. Hubungi konsultan herbal kami sekarang via WhatsApp dan dapatkan <span class="font-bold text-yellow-300">Voucher Diskon 10%</span> untuk pembelian pertama!</p>
+                <a href="https://wa.me/6281234567890?text=Halo%20Admin,%20saya%20mau%20konsultasi%20dan%20klaim%20diskon%2010%25" target="_blank" class="inline-flex items-center gap-3 bg-white text-slate-900 font-extrabold py-5 px-12 rounded-full hover:bg-slate-100 hover:scale-105 transition-all shadow-2xl">
+                    <i class="fa-brands fa-whatsapp text-3xl text-green-500"></i> Konsultasi & Pesan via WA
+                </a>
+                <p class="mt-6 text-sm text-brand-200"><i class="fa-solid fa-clock mr-1"></i> CS Kami Buka: Senin - Minggu (08.00 - 21.00 WIB)</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="mt-auto bg-black pt-16 pb-8 border-t-[10px] border-brand-500">
+        <div class="max-w-6xl mx-auto px-4 grid grid-cols-1 md:grid-cols-4 gap-10 mb-12 border-b border-slate-800 pb-12">
+            <div class="col-span-1 md:col-span-2">
+                <div class="text-3xl font-bold text-white mb-6 flex items-center gap-2">
+                    <div class="w-10 h-10 bg-brand-500 rounded-lg flex items-center justify-center"><i class="fa-solid fa-leaf text-white text-xl"></i></div>
+                    Herbal Nusantara
+                </div>
+                <p class="text-gray-400 text-sm max-w-md mb-6 leading-relaxed">Pusat herbal tradisional tersertifikasi BPOM. Kami mendampingi perjalanan sehat keluarga Indonesia melalui ekstrak tanaman obat berkualitas tinggi, tanpa residu kimia.</p>
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-gray-400 hover:text-white hover:bg-brand-500 hover:border-brand-500 transition-colors"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-gray-400 hover:text-white hover:brand-500 hover:bg-brand-500 hover:border-brand-500 transition-colors"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-gray-400 hover:text-white hover:bg-brand-500 hover:border-brand-500 transition-colors"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center text-gray-400 hover:text-white hover:bg-red-600 hover:border-red-600 transition-colors"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="font-bold text-white mb-6 text-lg">Informasi</h4>
+                <ul class="space-y-3 text-sm text-gray-400">
+                    <li><a href="#produk" class="hover:text-brand-400 transition-colors">Katalog & Promo</a></li>
+                    <li><a href="#tentang" class="hover:text-brand-400 transition-colors">Tentang Perusahaan</a></li>
+                    <li><a href="#testimoni" class="hover:text-brand-400 transition-colors">Testimoni Pelanggan</a></li>
+                    <li><a href="#" class="hover:text-brand-400 transition-colors">Syarat & Ketentuan</a></li>
+                    <li><a href="#" class="hover:text-brand-400 transition-colors">Kebijakan Privasi</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="font-bold text-white mb-6 text-lg">Kontak & Lokasi</h4>
+                <ul class="space-y-4 text-sm text-gray-400">
+                    <li class="flex items-start gap-3"><i class="fa-solid fa-location-dot mt-1 text-brand-500"></i> <span>Gedung Herbal Alami Lt.2<br>Jl. Sehat Alami No. 12<br>Sidoarjo, Jawa Timur 61273</span></li>
+                    <li class="flex items-center gap-3"><i class="fa-brands fa-whatsapp text-brand-500 text-lg"></i> <span>0812-3456-7890</span></li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-envelope text-brand-500"></i> <span>cs@herbalnusantara.com</span></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center gap-6 mb-8">
+            <div class="text-gray-500 text-sm font-semibold uppercase tracking-wider">Metode Pembayaran & Ekspedisi Aman:</div>
+            <div class="flex gap-4 text-gray-600 text-2xl">
+                <i class="fa-brands fa-cc-visa hover:text-gray-400 transition-colors"></i>
+                <i class="fa-brands fa-cc-mastercard hover:text-gray-400 transition-colors"></i>
+                <i class="fa-solid fa-money-bill-transfer hover:text-gray-400 transition-colors"></i>
+                <i class="fa-solid fa-truck-fast hover:text-gray-400 transition-colors"></i>
+                <i class="fa-solid fa-box-check hover:text-gray-400 transition-colors"></i>
+            </div>
+        </div>
+
+        <div class="text-center px-4 bg-black">
+            <p class="text-sm text-gray-500 mb-2">&copy; 2026 Herbal Nusantara. Hak Cipta Dilindungi Undang-Undang.</p>
+            <p class="text-xs text-gray-600 flex justify-center items-center gap-1">
+                Website Premium Dirancang oleh <a href="#" class="text-brand-500 font-bold hover:text-brand-400 transition-colors underline decoration-brand-500/50">PyntaDev Agency</a>
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
